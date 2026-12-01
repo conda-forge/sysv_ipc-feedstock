@@ -8,10 +8,6 @@ package:
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
   sha256: ef96ab33bb62e4d14142f0be0524dcc0c3c70c96442df2fc773c67b7c7514199
-  patches:
-    # AttributeError: module 'distutils.sysconfig' has no attribute 'get_config_h_filename'
-    - get_config_h_filename.patch
-    - last_receive_pid_skip.patch
 
 build:
   number: 0
